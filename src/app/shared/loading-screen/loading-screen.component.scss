@@ -1,0 +1,52 @@
+:host {
+  display: grid;
+  justify-items: center;
+  padding-block: 0.75em;
+}
+
+.dots {
+  display: flex;
+  gap: 0.3em;
+}
+
+.dots span {
+  inline-size: 0.45em;
+  block-size: 0.45em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dots span {
+    animation: bounce 1s ease-in-out infinite;
+  }
+
+  .dots span:nth-child(2) {
+    animation-delay: 120ms;
+  }
+
+  .dots span:nth-child(3) {
+    animation-delay: 240ms;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+
+  30% {
+    transform: translateY(-0.4em);
+  }
+}
