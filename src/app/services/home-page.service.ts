@@ -14,28 +14,32 @@ export class HomePageService {
   //TODO: calculate days from update, when it week - in weeks
   private readonly infos: Observable<DashboardStat[]> = of([
     {
-      id: 'users',
+      id: 0,
+      type: 'users',
       name: 'Total User',
       numbers: 40689,
       procent: 8.5,
       lastUpdate: new Date(Date.now() - 216000),
     },
     {
-      id: 'orders',
+      id: 1,
+      type: 'orders',
       name: 'Total Order',
       numbers: 10293,
       procent: 1.3,
       lastUpdate: new Date(Date.now() - 216000),
     },
     {
-      id: 'sales',
+      id: 2,
+      type: 'sales',
       name: 'Total Sales',
       numbers: 89000,
       procent: -4.3,
       lastUpdate: new Date(Date.now() - 216000),
     },
     {
-      id: 'pending',
+      id: 3,
+      type: 'pending',
       name: 'Total Pending',
       numbers: 2040,
       procent: 1.8,

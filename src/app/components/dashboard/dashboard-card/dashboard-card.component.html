@@ -1,0 +1,29 @@
+<li class="stat">
+  <div class="stat__info">
+    <div>
+      <div>{{ stat().name }}</div>
+      <div class="stat__value">
+        @if (stat().type === 'sales' || (!stat().id && stat().name === 'Total Sales')) {
+          {{ stat().numbers | currency: 'USD' : 'symbol' : '1.0-2' }}
+        } @else {
+          {{ stat().numbers | number }}
+        }
+      </div>
+    </div>
+
+    @if (statIcon(stat()); as icon) {
+      <div class="stat__image">
+        <img [src]="'home-page/' + icon" alt="" />
+      </div>
+    }
+  </div>
+  <div class="stat__change" [class.stat__change--negative]="stat().procent < 0">
+    @if (stat().procent !== 0) {
+      <img
+        [src]="stat().procent > 0 ? 'home-page/PathPositive.png' : 'home-page/PathNegative.png'"
+        alt=""
+      />
+    }
+    {{ (stat().procent < 0 ? -stat().procent : stat().procent) | number }}%
+  </div>
+</li>

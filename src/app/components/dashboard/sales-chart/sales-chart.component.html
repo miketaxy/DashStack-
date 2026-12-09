@@ -1,0 +1,15 @@
+<section class="sales-chart">
+  <header class="sales-chart__header">
+    <h2>Sales Details</h2>
+
+    <select class="sales-chart__filter">
+      <option>October</option>
+      <option>November</option>
+      <option>December</option>
+    </select>
+  </header>
+
+  <div class="sales-chart__body">
+    <canvas baseChart [type]="'line'" [data]="chartData" [options]="chartOptions"> </canvas>
+  </div>
+</section>

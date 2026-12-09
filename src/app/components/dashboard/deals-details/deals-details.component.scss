@@ -1,0 +1,98 @@
+﻿:host {
+  display: block;
+  margin-top: 29px;
+  padding: clamp(20px, 3vw, 37px);
+  background: #fff;
+  border-radius: 14px;
+  color: #202224;
+}
+
+.deals-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 30px;
+
+  h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  select {
+    width: 104px;
+    padding: 5px 12px;
+    border: 1px solid #dfe1e4;
+    border-radius: 5px;
+    background: #fafbfc;
+    color: #75787b;
+    font-family: inherit;
+    opacity: 1;
+  }
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-spacing: 0;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+th,
+td {
+  padding: 0 24px;
+  text-align: left;
+}
+
+th {
+  height: 48px;
+  background: #eff2f8;
+  font-weight: 700;
+
+  &:first-child {
+    border-radius: 12px 0 0 12px;
+  }
+
+  &:last-child {
+    border-radius: 0 12px 12px 0;
+  }
+}
+
+td {
+  height: 80px;
+  border-bottom: 1px solid #eceef0;
+  color: #454749;
+}
+
+th:last-child,
+td:last-child {
+  text-align: center;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  img {
+    object-fit: contain;
+  }
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: #eff2f8;
+  font-weight: 600;
+
+  &.delivered {
+    background: #00b69b;
+    color: #fff;
+  }
+}

@@ -1,5 +1,6 @@
 export interface DashboardStat {
-  id?: 'users' | 'orders' | 'sales' | 'pending';
+  id: number;
+  type: 'users' | 'orders' | 'sales' | 'pending' | 'other';
   name: string;
   numbers: number;
   procent: number;
